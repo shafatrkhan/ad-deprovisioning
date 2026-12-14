@@ -1,0 +1,4 @@
+# Never commit real leaver data or audit output
+*-deprovisioning-*.csv
+*-deprovisioning-*.log
+leavers.csv
